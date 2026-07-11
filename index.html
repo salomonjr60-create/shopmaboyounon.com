@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ma-Boyounon & Sons LLC - Wearable Technology, Smart Home Devices, Mobile Accessories, Gadgets, and Fitness Products." />
+  <title>Ma-Boyounon & Sons LLC | Wearable Technology Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-circle"></div>
+    <p>Loading premium smart gear...</p>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Ma-Boyounon & Sons</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#wearables">Wearable Technology</a>
+        <a href="#smart-home">Smart Home Technology</a>
+        <a href="#mobile-accessories">Mobile Accessories</a>
+        <a href="#gadgets">Gadgets</a>
+        <a href="#fitness">Fitness Products</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Premium Wearable Technology</p>
+          <h1>Smart Technology for Smarter Living</h1>
+          <p>Discover premium wearable technology, smart home devices, fitness products, and innovative gadgets designed to simplify your everyday life.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#featured-products">Shop Now</a>
+            <a class="btn btn-secondary" href="#categories">Browse Categories</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card">
+            <div class="hero-chip">Wearable Tech</div>
+            <img src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f?auto=format&fit=crop&w=900&q=80" alt="Smart wearable technology" />
+          </div>
+          <div class="hero-highlight">
+            <p>New arrivals</p>
+            <strong>Connected smart watches and fitness systems</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section categories" id="categories">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Featured Categories</p>
+          <h2>Browse by collection</h2>
+        </div>
+        <div class="category-grid">
+          <a class="category-card" href="#wearables">
+            <span>Wearable Technology</span>
+          </a>
+          <a class="category-card" href="#smart-home">
+            <span>Smart Home Technology</span>
+          </a>
+          <a class="category-card" href="#mobile-accessories">
+            <span>Mobile Accessories</span>
+          </a>
+          <a class="category-card" href="#gadgets">
+            <span>Gadgets</span>
+          </a>
+          <a class="category-card" href="#fitness">
+            <span>Fitness Products</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">About Us</p>
+          <h2>Built for smart living, designed for your lifestyle</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon">⚡</span>
+            <h3>Fast, worldwide delivery</h3>
+            <p>Get premium gadgets delivered quickly with transparent tracking and local support.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">🛡️</span>
+            <h3>Curated quality products</h3>
+            <p>Every device is selected for durability, reliability, and seamless everyday use.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">💬</span>
+            <h3>Dedicated customer care</h3>
+            <p>We help you choose the right tech and support every purchase with friendly service.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section featured-products" id="featured-products">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Editor’s picks</p>
+          <h2>Featured Products</h2>
+        </div>
+        <div class="search-row">
+          <label class="search-label" for="productSearch">Search products</label>
+          <input id="productSearch" class="search-input" type="search" placeholder="Search by name or category" aria-label="Search products" />
+        </div>
+        <div class="products-grid" id="productsGrid">
+          <article class="product-card" data-name="Smart Watch" data-category="Wearable Technology" data-keywords="smart watch wearable" tabindex="0">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=800&q=80" alt="Smart Watch" /></div>
+            <div class="product-info">
+              <span class="product-category">Wearable Technology</span>
+              <h3>Smart Watch</h3>
+              <p class="product-description">High-performance watch with health tracking and connected notifications.</p>
+              <div class="product-meta">
+                <span class="price">$259</span>
+                <span class="rating">★★★★☆</span>
+              </div>
+              <a class="btn btn-outline" href="#wearables">View Details</a>
+            </div>
+          </article>
+          <article class="product-card" data-name="Smart Plug" data-category="Smart Home Technology" data-keywords="smart plug home" tabindex="0">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1579546929662-711aa81148cf?auto=format&fit=crop&w=800&q=80" alt="Smart Plug" /></div>
+            <div class="product-info">
+              <span class="product-category">Smart Home Technology</span>
+              <h3>Smart Plug</h3>
+              <p class="product-description">Control outlets remotely with scheduling and energy tracking.</p>
+              <div class="product-meta">
+                <span class="price">$39</span>
+                <span class="rating">★★★★☆</span>
+              </div>
+              <a class="btn btn-outline" href="#smart-home">View Details</a>
+            </div>
+          </article>
+          <article class="product-card" data-name="Wireless Charger" data-category="Mobile Accessories" data-keywords="wireless charger phone accessories" tabindex="0">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80" alt="Wireless Charger" /></div>
+            <div class="product-info">
+              <span class="product-category">Mobile Accessories</span>
+              <h3>Wireless Charger</h3>
+              <p class="product-description">Fast charging pad for every compatible smartphone.</p>
+              <div class="product-meta">
+                <span class="price">$49</span>
+                <span class="rating">★★★★☆</span>
+              </div>
+              <a class="btn btn-outline" href="#mobile-accessories">View Details</a>
+            </div>
+          </article>
+          <article class="product-card" data-name="Digital Notebook" data-category="Gadgets" data-keywords="digital notebook gadgets" tabindex="0">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Digital Notebook" /></div>
+            <div class="product-info">
+              <span class="product-category">Gadgets</span>
+              <h3>Digital Notebook</h3>
+              <p class="product-description">Reusable notebook that digitizes notes instantly to the cloud.</p>
+              <div class="product-meta">
+                <span class="price">$129</span>
+                <span class="rating">★★★★☆</span>
+              </div>
+              <a class="btn btn-outline" href="#gadgets">View Details</a>
+            </div>
+          </article>
+          <article class="product-card" data-name="Massage Gun" data-category="Fitness Products" data-keywords="massage gun fitness" tabindex="0">
+            <div class="product-image"><img src="https://images.unsplash.com/photo-1593623911623-7b15bcc60c78?auto=format&fit=crop&w=800&q=80" alt="Massage Gun" /></div>
+            <div class="product-info">
+              <span class="product-category">Fitness Products</span>
+              <h3>Massage Gun</h3>
+              <p class="product-description">Deep tissue percussion therapy for recovery and mobility.</p>
+              <div class="product-meta">
+                <span class="price">$199</span>
+                <span class="rating">★★★★☆</span>
+              </div>
+              <a class="btn btn-outline" href="#fitness">View Details</a>
+            </div>
+          </article>
+        </div>
+        <p class="search-empty visually-hidden" id="searchEmpty" role="status" aria-live="polite">No products matched your search. Try a different term.</p>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Customer stories</p>
+          <h2>What our customers love</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <p>“The smartwatch I bought from Ma-Boyounon changed the way I track workouts. The delivery was fast, and the support team answered every question.”</p>
+            <strong>– Leila, Dubai</strong>
+          </article>
+          <article class="testimonial-card">
+            <p>“These smart home products feel premium and work seamlessly together. I installed the entire set in one afternoon and the automation has been flawless.”</p>
+            <strong>– Karim, Abu Dhabi</strong>
+          </article>
+          <article class="testimonial-card">
+            <p>“I love the customer service and the product quality. The fitness gear is stylish, comfortable, and really motivates me to keep moving.”</p>
+            <strong>– Nour, Sharjah</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-gallery" id="wearables">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Wearable Technology</p>
+          <h2>Wearables designed for daily life</h2>
+        </div>
+        <div class="product-list">
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=800&q=80" alt="Smart Watch" />
+            <div>
+              <span>Dubai</span>
+              <h3>Smart Watch</h3>
+              <p>Advanced health metrics, NFC payments, and premium finish for everyday wear.</p>
+              <div class="detail-row"><span>Category:</span><strong>Wearable Technology</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$259</strong></div>
+              <div class="detail-row"><span>Availability:</span><strong>In Stock</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1526045612212-70caf35c14df?auto=format&fit=crop&w=800&q=80" alt="Fitness Tracker" />
+            <div>
+              <span>Dubai</span>
+              <h3>Fitness Tracker</h3>
+              <p>Lightweight tracker with activity coaching and sleep analytics.</p>
+              <div class="detail-row"><span>Category:</span><strong>Wearable Technology</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$119</strong></div>
+              <div class="detail-row"><span>Availability:</span><strong>In Stock</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1509223197845-458d87318791?auto=format&fit=crop&w=800&q=80" alt="Heart Rate Monitor" />
+            <div>
+              <span>Dubai</span>
+              <h3>Heart Rate Monitor</h3>
+              <p>Accurate sensor with companion app insights for workouts and rest.</p>
+              <div class="detail-row"><span>Category:</span><strong>Wearable Technology</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$89</strong></div>
+              <div class="detail-row"><span>Availability:</span><strong>Limited Stock</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80" alt="Smart Ring" />
+            <div>
+              <span>Dubai</span>
+              <h3>Smart Ring</h3>
+              <p>Minimal design with contactless access, wellness tracking, and notifications.</p>
+              <div class="detail-row"><span>Category:</span><strong>Wearable Technology</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$149</strong></div>
+              <div class="detail-row"><span>Availability:</span><strong>In Stock</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://source.unsplash.com/featured/800x800/?smart-glasses" alt="Smart Glasses" />
+            <div>
+              <span>Dubai</span>
+              <h3>Smart Glasses</h3>
+              <p>Sleek AR companion glasses with voice commands and subtle notifications.</p>
+              <div class="detail-row"><span>Category:</span><strong>Wearable Technology</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$329</strong></div>
+              <div class="detail-row"><span>Availability:</span><strong>Preorder</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-gallery" id="smart-home">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Smart Home Technology</p>
+          <h2>Create a seamless connected home</h2>
+        </div>
+        <div class="product-list">
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=800&q=80" alt="Smart Plug" />
+            <div>
+              <span>Dubai</span>
+              <h3>Smart Plug</h3>
+              <p>Remote power control with energy reports and scene automation.</p>
+              <div class="detail-row"><span>Category:</span><strong>Smart Home Technology</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$39</strong></div>
+              <div class="detail-row"><span>Availability:</span><strong>In Stock</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=80" alt="Smart Bulb" />
+            <div>
+              <span>Dubai</span>
+              <h3>Smart Bulb</h3>
+              <p>Color temperature control, schedules, and voice-ready automation.</p>
+              <div class="detail-row"><span>Category:</span><strong>Smart Home Technology</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$24</strong></div>
+              <div class="detail-row"><span>Availability:</span><strong>In Stock</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1545235613-1b1e691d43c5?auto=format&fit=crop&w=800&q=80" alt="Security Camera" />
+            <div>
+              <span>Dubai</span>
+              <h3>Security Camera</h3>
+              <p>HD video, motion alerts, and cloud storage for peace of mind.</p>
+              <div class="detail-row"><span>Category:</span><strong>Smart Home Technology</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$89</strong></div>
+              <div class="detail-row"><span>Availability:</span><strong>Low Stock</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80" alt="Smart Doorbell" />
+            <div>
+              <span>Dubai</span>
+              <h3>Smart Doorbell</h3>
+              <p>Live video, two-way talk, and smart motion detection for home entry.</p>
+              <div class="detail-row"><span>Category:</span><strong>Smart Home Technology</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$129</strong></div>
+              <div class="detail-row"><span>Availability:</span><strong>In Stock</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1516594798944-70dca427288f?auto=format&fit=crop&w=800&q=80" alt="Motion Sensor" />
+            <div>
+              <span>Dubai</span>
+              <h3>Motion Sensor</h3>
+              <p>Responsive room detection with adaptive alerts and smart scenes.</p>
+              <div class="detail-row"><span>Category:</span><strong>Smart Home Technology</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$45</strong></div>
+              <div class="detail-row"><span>Availability:</span><strong>In Stock</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-gallery" id="mobile-accessories">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Mobile Accessories</p>
+          <h2>Stylish essentials for every device</h2>
+        </div>
+        <div class="product-list">
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80" alt="Wireless Charger" />
+            <div>
+              <span>Dubai</span>
+              <h3>Wireless Charger</h3>
+              <p>Compact charging pad with smart power delivery.</p>
+              <div class="detail-row"><span>Category:</span><strong>Mobile Accessories</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$49</strong></div>
+              <div class="detail-row"><span>Rating:</span><strong>4.6 / 5</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1523475496153-3d6cc7f5a77f?auto=format&fit=crop&w=800&q=80" alt="Power Bank" />
+            <div>
+              <span>Dubai</span>
+              <h3>Power Bank</h3>
+              <p>Reliable high-capacity battery for travel and daily use.</p>
+              <div class="detail-row"><span>Category:</span><strong>Mobile Accessories</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$59</strong></div>
+              <div class="detail-row"><span>Rating:</span><strong>4.7 / 5</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://source.unsplash.com/featured/800x800/?phone-stand" alt="Phone Stand" />
+            <div>
+              <span>Dubai</span>
+              <h3>Phone Stand</h3>
+              <p>Minimal stand with adjustable angles for desktop convenience.</p>
+              <div class="detail-row"><span>Category:</span><strong>Mobile Accessories</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$22</strong></div>
+              <div class="detail-row"><span>Rating:</span><strong>4.5 / 5</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1512499617640-c2f9993153f1?auto=format&fit=crop&w=800&q=80" alt="Bluetooth Earbuds" />
+            <div>
+              <span>Dubai</span>
+              <h3>Bluetooth Earbuds</h3>
+              <p>Noise-isolating earbuds with crystal clear sound and long battery life.</p>
+              <div class="detail-row"><span>Category:</span><strong>Mobile Accessories</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$89</strong></div>
+              <div class="detail-row"><span>Rating:</span><strong>4.8 / 5</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1508873699372-7ae8c129f1b8?auto=format&fit=crop&w=800&q=80" alt="Charging Cable" />
+            <div>
+              <span>Dubai</span>
+              <h3>Charging Cable</h3>
+              <p>Durable braided cable with fast data sync and fast charging.</p>
+              <div class="detail-row"><span>Category:</span><strong>Mobile Accessories</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$19</strong></div>
+              <div class="detail-row"><span>Rating:</span><strong>4.4 / 5</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-gallery" id="gadgets">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Gadgets That Make Life Easier</p>
+          <h2>Smart tools for daily convenience</h2>
+        </div>
+        <div class="product-list">
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Digital Notebook" />
+            <div>
+              <span>Dubai</span>
+              <h3>Digital Notebook</h3>
+              <p>Transform handwritten notes into digital files instantly.</p>
+              <div class="detail-row"><span>Price:</span><strong>$129</strong></div>
+              <div class="detail-row"><span>Stock:</span><strong>In Stock</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?auto=format&fit=crop&w=800&q=80" alt="Cable Organizer" />
+            <div>
+              <span>Dubai</span>
+              <h3>Cable Organizer</h3>
+              <p>Keep cables and gadgets neatly packed for travel and home.
+              </p>
+              <div class="detail-row"><span>Price:</span><strong>$29</strong></div>
+              <div class="detail-row"><span>Stock:</span><strong>In Stock</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://source.unsplash.com/featured/800x800/?luggage-tracker" alt="Luggage Tracker" />
+            <div>
+              <span>Dubai</span>
+              <h3>Luggage Tracker</h3>
+              <p>Smart tracking device that helps you locate bags anywhere.</p>
+              <div class="detail-row"><span>Price:</span><strong>$79</strong></div>
+              <div class="detail-row"><span>Stock:</span><strong>Low Stock</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://source.unsplash.com/featured/800x800/?portable-translator" alt="Portable Translator" />
+            <div>
+              <span>Dubai</span>
+              <h3>Portable Translator</h3>
+              <p>Instant voice translation for conversations on the go.</p>
+              <div class="detail-row"><span>Price:</span><strong>$139</strong></div>
+              <div class="detail-row"><span>Stock:</span><strong>In Stock</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1511381939415-0b6ff3df5228?auto=format&fit=crop&w=800&q=80" alt="Smart Lock" />
+            <div>
+              <span>Dubai</span>
+              <h3>Smart Lock</h3>
+              <p>Keyless entry with smartphone control and secure monitoring.</p>
+              <div class="detail-row"><span>Price:</span><strong>$179</strong></div>
+              <div class="detail-row"><span>Stock:</span><strong>In Stock</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://source.unsplash.com/featured/800x800/?smart-coffee-maker" alt="Smart Coffee Maker" />
+            <div>
+              <span>Dubai</span>
+              <h3>Smart Coffee Maker</h3>
+              <p>Remote brewing and personalized recipes through your phone.</p>
+              <div class="detail-row"><span>Price:</span><strong>$219</strong></div>
+              <div class="detail-row"><span>Stock:</span><strong>Limited Stock</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-gallery" id="fitness">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Fitness Products</p>
+          <h2>Performance-driven recovery gear</h2>
+        </div>
+        <div class="product-list">
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1593623911623-7b15bcc60c78?auto=format&fit=crop&w=800&q=80" alt="Massage Gun" />
+            <div>
+              <span>Dubai</span>
+              <h3>Massage Gun</h3>
+              <p>Recovery tool with multiple speeds and ergonomic design.</p>
+              <div class="detail-row"><span>Category:</span><strong>Fitness Products</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$199</strong></div>
+              <div class="detail-row"><span>Rating:</span><strong>4.8 / 5</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1526401485004-3dc7f38e1d7b?auto=format&fit=crop&w=800&q=80" alt="Smart Scale" />
+            <div>
+              <span>Dubai</span>
+              <h3>Smart Scale</h3>
+              <p>Body composition tracking with app sync for detailed health metrics.</p>
+              <div class="detail-row"><span>Category:</span><strong>Fitness Products</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$99</strong></div>
+              <div class="detail-row"><span>Rating:</span><strong>4.7 / 5</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1599058917212-9b0f739b3f6b?auto=format&fit=crop&w=800&q=80" alt="Resistance Bands" />
+            <div>
+              <span>Dubai</span>
+              <h3>Resistance Bands</h3>
+              <p>Premium band set for strength, mobility, and recovery sessions.</p>
+              <div class="detail-row"><span>Category:</span><strong>Fitness Products</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$34</strong></div>
+              <div class="detail-row"><span>Rating:</span><strong>4.6 / 5</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://images.unsplash.com/photo-1555448248-08565e7b0b07?auto=format&fit=crop&w=800&q=80" alt="Smart Water Bottle" />
+            <div>
+              <span>Dubai</span>
+              <h3>Smart Water Bottle</h3>
+              <p>Hydration reminders and consumption tracking for healthier habits.</p>
+              <div class="detail-row"><span>Category:</span><strong>Fitness Products</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$49</strong></div>
+              <div class="detail-row"><span>Rating:</span><strong>4.5 / 5</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+          <article class="detail-card">
+            <img src="https://source.unsplash.com/featured/800x800/?recovery-tools" alt="Recovery Tools" />
+            <div>
+              <span>Dubai</span>
+              <h3>Recovery Tools</h3>
+              <p>Premium kit for muscle recovery, stretching, and regeneration.</p>
+              <div class="detail-row"><span>Category:</span><strong>Fitness Products</strong></div>
+              <div class="detail-row"><span>Price:</span><strong>$79</strong></div>
+              <div class="detail-row"><span>Rating:</span><strong>4.7 / 5</strong></div>
+              <button class="btn btn-primary">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-details">
+          <p class="eyebrow">Get in touch</p>
+          <h2>Contact Ma-Boyounon & Sons LLC</h2>
+          <p>Reach out for product inquiries, wholesale requests, or bespoke wearable technology solutions.</p>
+          <div class="info-panel">
+            <div><strong>Business Name</strong><span>Ma-Boyounon & Sons LLC</span></div>
+            <div><strong>Phone</strong><span>+971 56 241 1885</span></div>
+            <div><strong>Email</strong><a href="mailto:alphonsosalomon@gmail.com">alphonsosalomon@gmail.com</a></div>
+          </div>
+        </div>
+        <form class="contact-form" action="#" aria-label="Contact form">
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="Your name" required />
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="name@example.com" required />
+          <label for="phone">Phone Number</label>
+          <input id="phone" type="tel" placeholder="+971 56 241 1885" />
+          <label for="subject">Subject</label>
+          <input id="subject" type="text" placeholder="Interested in wearable tech" />
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="How can we help you?" required></textarea>
+          <button class="btn btn-primary" type="submit">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#home">Ma-Boyounon & Sons</a>
+        <p>Wearable technology and smart lifestyle products with an elegant, modern shopping experience.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About Us</a>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms & Conditions</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+    <div class="footer-copy">© 2026 Ma-Boyounon & Sons LLC. All rights reserved.</div>
+  </footer>
+
+  <button class="top-button" id="topButton" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
